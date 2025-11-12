@@ -10,7 +10,7 @@ seaborn==0.13.2
 
 # Deep Learning
 tensorflow==2.20.0
-keras==3.5.0
+
 
 # Utilities
 jupyter==1.1.1
