@@ -1,0 +1,24 @@
+# Core scientific libraries
+pandas==2.2.3
+numpy==2.1.3
+scikit-learn==1.5.2
+scipy==1.14.1
+
+# Visualisation libraries
+matplotlib==3.9.2
+seaborn==0.13.2
+
+# Deep Learning
+tensorflow==2.20.0
+keras==3.5.0
+
+# Utilities
+jupyter==1.1.1
+notebook==7.2.2
+ipykernel==6.29.5
+
+# Optional – only if using Kaggle API for dataset download
+kaggle==1.6.14
+
+# Optional – progress bars, system utils (handy but not required)
+tqdm==4.66.5
