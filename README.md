@@ -14,7 +14,7 @@ CS3AM_AirQuality_Project/
 ├── notebooks/
 │   ├── 01_eda.ipynb
 │   ├── 02_preprocessing.ipynb
-│   ├── 03_ml.ipynb
+│   ├── 03_ml_baseline.ipynb
 │   └── 04_deep_learning.ipynb
 │
 ├── report/
