@@ -14,7 +14,7 @@ CS3AM_AirQuality_Project/
 ├── notebooks/
 │   ├── 01_eda.ipynb
 │   ├── 02_preprocessing.ipynb
-│   ├── 03_ml.ipynb
+│   ├── 03_ml_baseline.ipynb
 │   └── 04_deep_learning.ipynb
 │
 ├── report/
@@ -86,6 +86,6 @@ Then open in order:
 
 02_preprocessing.ipynb — Data cleaning and encoding
 
-03_ml.ipynb — Random Forest model
+03_ml_baseline.ipynb — Random Forest model
 
 04_deep_learning.ipynb — Neural network model
